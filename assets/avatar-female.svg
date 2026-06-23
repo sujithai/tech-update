@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Female avatar placeholder">
+  <circle cx="256" cy="256" r="240" fill="#e8e9e7"/>
+  <path d="M144 236c0-88 45-146 112-146s112 58 112 146c0 42 18 78 45 103-48 23-95 36-157 36s-109-13-157-36c27-25 45-61 45-103z" fill="#05070a"/>
+  <path d="M116 452c15-70 70-114 140-114s125 44 140 114H116z" fill="#05070a"/>
+  <path d="M184 205c0-51 30-84 72-84s72 33 72 84c0 53-27 91-72 91s-72-38-72-91z" fill="#05070a"/>
+</svg>

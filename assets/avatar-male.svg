@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Male avatar placeholder">
+  <circle cx="256" cy="256" r="240" fill="#e8e9e7"/>
+  <path d="M178 188c0-55 32-91 78-91s78 36 78 91c0 56-28 100-78 100s-78-44-78-100z" fill="#05070a"/>
+  <path d="M118 446c11-82 68-132 138-132s127 50 138 132H118z" fill="#05070a"/>
+  <path d="M161 177c2-58 38-97 95-97s93 39 95 97c-15-28-48-43-95-43s-80 15-95 43z" fill="#05070a"/>
+</svg>
